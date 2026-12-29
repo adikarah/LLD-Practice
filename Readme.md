@@ -11,3 +11,4 @@
 #### 9. Vending Machine
 #### 10. Parking Lot
 #### 11. Rate Limiter
+#### 12. LRU Cache
